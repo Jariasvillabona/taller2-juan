@@ -18,3 +18,5 @@ print("80 kilogramos son", (80 / 0.454), "libras")
 print("10 libras son", (10 * 0.454), "kilogramos") 
 # convertir de litros a galones
 print("10 litros son", (10/3.785), "galones")
+# convertir de galones a litros
+print("10 galones son", (10 * 3.785), "litros")
