@@ -15,4 +15,6 @@ print("10 pies son", (10 * 30.48), "centímetros y", (10*0.3048), "metros")
 # convertir de kilogramos a libras
 print("80 kilogramos son", (80 / 0.454), "libras")
 # convertir de libras a kilogramos
-print("100 libras son", (100 * 0.454), "kilogramos") 
+print("10 libras son", (10 * 0.454), "kilogramos") 
+# convertir de litros a galones
+print("10 litros son", (10/3.785), "galones")
