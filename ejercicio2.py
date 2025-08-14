@@ -20,3 +20,5 @@ print("10 libras son", (10 * 0.454), "kilogramos")
 print("10 litros son", (10/3.785), "galones")
 # convertir de galones a litros
 print("10 galones son", (10 * 3.785), "litros")
+# convertir de grados Celsius a Fahrenheit
+print("10 grados Celsius son", (10 * 9/5 + 32), "grados Fahrenheit")
